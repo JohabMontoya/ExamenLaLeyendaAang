@@ -1,0 +1,2 @@
+Avatar;Johab;Mexicali;Hombre;21;true;4
+MaestroTierra;Johab;Mexicali;Hombre;21;true;-50
